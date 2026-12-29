@@ -1,5 +1,5 @@
 
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 export default function About() {
   return (
@@ -141,7 +141,7 @@ export default function About() {
       <section className="about-cta">
         <span className="eyebrow">HAVE SOMETHING IN MIND?</span>
         <h2>Let's make something meaningful.</h2>
-        <a href="mailto:hello@example.com" className="button button-dark">
+        <a href="mailto:ewatechie001@gmail.com" className="button button-dark">
           Get in touch <ArrowUpRight size={18} />
         </a>
       </section>
