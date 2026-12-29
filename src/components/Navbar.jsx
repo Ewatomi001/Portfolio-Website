@@ -12,6 +12,7 @@ export default function Navbar() {
       <nav>
         <NavLink to="/">Home</NavLink>
         <NavLink to="/about">About</NavLink>
+        <NavLink to="/journal">Journal</NavLink>
         <a href="/#work">Work</a>
       </nav>
 

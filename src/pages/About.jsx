@@ -1,12 +1,15 @@
 
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Sparkles } from "lucide-react";
 
 export default function About() {
   return (
     <main className="about-page container">
 
       <section className="about-hero">
-        <span className="eyebrow">A LITTLE ABOUT ME</span>
+        <div className="about-hero-top">
+          <span className="eyebrow">A LITTLE ABOUT ME</span>
+          <span className="about-location">BASED IN NIGERIA · WORKING GLOBALLY</span>
+        </div>
 
         <h1>
           Designer by passion.
@@ -25,16 +28,18 @@ export default function About() {
       <section className="about-story">
         <div className="about-image">
           
-          <img
-            src="/images/barakat.jpg"
-            alt="Barakat Opeyemi Abdulhakeem"
-          />
+          <div className="about-image-art" role="img" aria-label="A warm abstract portrait illustration">
+            <span className="about-image-orbit" />
+            <span className="about-image-spark"><Sparkles size={20}/></span>
+            <span className="about-image-monogram">B<span>.</span></span>
+            <span className="about-image-caption">DESIGNING WITH PEOPLE IN MIND</span>
+          </div>
         </div>
 
         <div className="about-copy">
           <span className="eyebrow">MY STORY</span>
 
-          <h2>How it all started.</h2>
+          <h2>Curiosity led me here.</h2>
 
           <p>
             My journey into technology started long
@@ -74,7 +79,7 @@ export default function About() {
 
       <section className="approach-section">
         <span className="eyebrow">WHAT GUIDES MY WORK</span>
-        <h2>Design with intention.</h2>
+        <h2>Good work starts with care.</h2>
 
         <div className="approach-grid">
           <article>
