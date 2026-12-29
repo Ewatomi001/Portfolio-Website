@@ -24,7 +24,7 @@ export default function About() {
 
       <section className="about-story">
         <div className="about-image">
-          {/* Replace with your portrait */}
+          
           <img
             src="/images/barakat.jpg"
             alt="Barakat Opeyemi Abdulhakeem"

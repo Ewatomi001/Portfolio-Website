@@ -327,7 +327,7 @@ a {
   font-size: 14px;
 }
 
-/* APPROACH */
+
 
 .approach-section {
   padding: 90px 0;
@@ -388,7 +388,7 @@ a {
   color: var(--muted);
 }
 
-/* CTA */
+
 
 .about-cta {
   background: #f4f6fc;
@@ -404,7 +404,7 @@ a {
   margin: 25px 0 35px;
 }
 
-/* RESPONSIVE */
+
 
 @media (max-width: 768px) {
   .navbar {
