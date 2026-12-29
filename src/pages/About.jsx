@@ -29,8 +29,6 @@ export default function About() {
         <div className="about-image">
           
           <div className="about-image-art" role="img" aria-label="A warm abstract portrait illustration">
-            <span className="about-image-orbit" />
-            <span className="about-image-spark"><Sparkles size={20}/></span>
             <span className="about-image-monogram">B<span>.</span></span>
             <span className="about-image-caption">DESIGNING WITH PEOPLE IN MIND</span>
           </div>
